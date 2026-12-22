@@ -1,0 +1,30 @@
+name: Проблема с Табло
+description: Вкладки дублируются, ярлык не запускается или не срабатывают клавиши
+title: "[Табло] "
+body:
+  - type: dropdown
+    id: method
+    attributes:
+      label: Что вы используете?
+      options:
+        - Ярлык из архива
+        - Собственный ярлык с параметром запуска
+        - Расширение
+        - Оба способа
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия Яндекс Браузера и Windows
+      description: Версия браузера указана на странице browser://help
+      placeholder: "26.11.3.960, Windows 11"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что произошло?
+      description: Укажите, как вы запустили браузер и что случилось при нажатии «+» или Alt+T. Уберите личные данные и адреса открытых страниц.
+    validations:
+      required: true

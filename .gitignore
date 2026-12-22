@@ -1,0 +1,10 @@
+/dist/
+__pycache__/
+*.py[cod]
+*.lnk
+*.zip
+Thumbs.db
+.DS_Store
+.env
+.vscode/
+.idea/

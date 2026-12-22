@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 398" width="1440" height="398" role="img" aria-labelledby="title desc">
+<title id="title">Одно Табло</title>
+<desc id="desc">Ярлык для Яндекс Браузера на Windows. Курсор нажимает плюс, и браузер показывает одно Табло.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#101822"/><stop offset=".54" stop-color="#11212b"/><stop offset="1" stop-color="#183c42"/></linearGradient>
+ <linearGradient id="pane" x2=".85" y2="1"><stop stop-color="#1c303f"/><stop offset="1" stop-color="#101823"/></linearGradient>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.4" fill="#87f3ce" opacity=".21"/></pattern>
+ <clipPath id="crop"><rect width="1440" height="398" rx="28"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+<rect width="1440" height="398" fill="url(#bg)"/>
+<rect x="756" width="700" height="398" fill="url(#dots)"/>
+<g fill="none" stroke="#82e4cb" stroke-opacity=".22" stroke-width="1.4">
+<circle cx="1185" cy="219" r="368"/><circle cx="1185" cy="219" r="340"/><circle cx="1185" cy="219" r="312"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<g transform="translate(82 67)">
+<path d="M0 8Q0 0 8 0H26L33 7H49Q56 7 56 14V40Q56 48 48 48H8Q0 48 0 40Z" fill="#83edcb"/>
+<path d="M18 27H38M28 17V37" stroke="#113b39" stroke-width="6" stroke-linecap="round"/>
+<text x="78" y="34" font-size="24" font-weight="600" fill="#98f2d4" letter-spacing="3">ЯНДЕКС БРАУЗЕР</text>
+</g>
+<text x="75" y="226" fill="#f5f8fa" font-size="104" font-weight="700" letter-spacing="-4">Одно <tspan fill="#83edcb">Табло</tspan></text>
+<text x="82" y="298" fill="#c6d8df" font-size="34">Один «+» без лишних вкладок</text>
+<g transform="translate(826 65)">
+<rect x="14" y="18" width="518" height="270" rx="23" fill="#0c151e" opacity=".5"/>
+<rect width="518" height="270" rx="23" fill="url(#pane)" stroke="#6aa399" stroke-width="2"/>
+<path d="M0 66V22Q0 0 22 0H496Q518 0 518 22V66Z" fill="#263e4c"/>
+<path d="M20 66V33Q20 16 37 16H232Q249 16 249 33V66Z" fill="#142430"/>
+<circle cx="49" cy="41" r="9" fill="#83edcb"/>
+<text x="72" y="49" font-size="23" fill="#f1f6ff" font-weight="500">Табло</text>
+<path d="M215 35l12 12m0-12l-12 12" stroke="#92adb7" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="290" cy="39" r="23" fill="#83edcb"/>
+<path d="M280 39H300M290 29V49" stroke="#12413a" stroke-width="4.5" stroke-linecap="round"/>
+<g fill="#7997a3"><circle cx="444" cy="34" r="5"/><circle cx="465" cy="34" r="5"/><circle cx="486" cy="34" r="5"/></g>
+<rect x="60" y="121" width="398" height="48" rx="24" fill="#f4fbfa"/>
+<g stroke="#477771" stroke-width="3" fill="none" stroke-linecap="round"><circle cx="90" cy="143" r="8"/><path d="M96 149l7 7"/></g>
+<rect x="116" y="139" width="2" height="14" fill="#487472"/>
+<g><rect x="121" y="193" width="58" height="42" rx="10" fill="#7be6c4"/><rect x="194" y="193" width="58" height="42" rx="10" fill="#7999db"/><rect x="267" y="193" width="58" height="42" rx="10" fill="#ebb678"/><rect x="340" y="193" width="58" height="42" rx="10" fill="#a896d5"/></g>
+<path d="M297 44l17 73 15-21 18 25 13-10-18-24 25-5Z" fill="#f5fffc" stroke="#0a2027" stroke-width="5" stroke-linejoin="round"/>
+</g></g></g></svg>

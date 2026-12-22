@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><title>Черновик запроса</title>
+<link rel="stylesheet" href="draft.css"><script defer src="draft.js"></script>
+</head><body>
+<header><img src="icons/48.png" width="34" height="34" alt=""><h1>Одна новая вкладка</h1></header>
+<main>
+<p>Если Табло уже открыто, «+» вернёт к нему при распознавании новой вкладки. Для прямого переключения нажмите Alt+T.</p>
+<form>
+<label for="draft">Черновик запроса</label>
+<div class="entry">
+  <input id="draft" type="text" placeholder="Что найти?" autocomplete="off" spellcheck="false" maxlength="2000" autofocus>
+  <button id="clear" type="button" aria-label="Стереть черновик" title="Стереть черновик" hidden>×</button>
+</div>
+<div class="bottom"><small id="saved">Сохраняется в этом браузере</small><button class="primary" type="submit" disabled>Найти в Яндексе ↗</button></div>
+</form>
+<p>Открыть черновик снова можно через Alt+Shift+Q. Текст из адресной строки сюда не копируется.</p>
+</main></body></html>
